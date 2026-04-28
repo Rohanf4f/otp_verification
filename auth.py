@@ -1,0 +1,10 @@
+from pydantic import BaseModel
+
+class OTPRequest(BaseModel):
+    phone_number: str
+    
+class OTPVerifyRequest(BaseModel):
+    phone_number: str
+    otp: str
+    
+    
